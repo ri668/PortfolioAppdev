@@ -1,0 +1,31 @@
+<div class="card p-4 shadow-sm">
+    <h2>Contact Me</h2>
+  
+    <form
+  action="https://formspree.io/f/meollayb"
+  method="POST"
+>
+      <div class="mb-3">
+        <label class="form-label">Name</label>
+        <input name="name" name="name" class="form-control" required>
+      </div>
+  
+      <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input name="email" id="email" type="email" class="form-control" required>
+      </div>
+  
+      <div class="mb-3">
+        <label class="form-label">Message</label>
+        <textarea name="message" id="message" class="form-control" required></textarea>
+      </div>
+  
+      <button type="submit" class="btn btn-primary">Send</button>
+    </form>
+  
+    <div *ngIf="submitted" class="alert alert-success mt-3">
+      Thank you, {{ name }}! Your message has been sent.
+    </div>
+  </div>
+  
+  

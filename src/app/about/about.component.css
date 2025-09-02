@@ -1,0 +1,93 @@
+h2 {
+    color: #28a745;
+  }
+  
+
+  table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+  }
+
+
+  td {
+
+    padding: 6px 0px 10px;
+
+    vertical-align: top;
+
+    font-family: 'Times New Roman', Times, serif;
+
+    font-size: 18px;
+
+  }
+
+
+  .info-label {
+
+    font-weight: bold;
+
+    width: 150px;
+
+    white-space: nowrap;
+
+  }
+
+
+  h1 {
+
+    text-align: center;
+    color: red;
+
+  }
+
+
+  h2 {
+
+    margin-top: 30px;
+
+  }
+
+
+
+  .divider {
+
+    height: 3px;
+
+    width: 100%;
+
+    margin: 10px 0;
+
+    height: 4px;
+    background-color: black;
+
+  }
+
+
+  .titled {
+
+    font-size: 28px;
+
+  }
+
+
+  .head, .section {
+
+    font-size:45px;
+  }
+
+
+  .spaced {
+
+    padding-left: 100px;
+
+  }
+
+
+  .spacedTwo {
+
+    padding-left: 72px;
+
+  }

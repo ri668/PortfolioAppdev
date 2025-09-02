@@ -1,0 +1,38 @@
+<div class="card p-4 shadow-sm profile-card">
+  <h2 class="section-title text-success">About Rieci</h2>
+  <p class="intro">
+    
+
+  <!-- PERSONAL INFO -->
+  <div class="section">
+    <h5 class="titled">{{titleOne}}</h5>
+    <table>
+      <tr><td class="info-label">Age:</td><td class="spaced">{{age}}</td></tr>
+      <tr><td class="info-label">Date of Birth:</td><td class="spaced">{{dateOfBirth}}</td></tr>
+      <tr><td class="info-label">Place of Birth:</td><td class="spaced">{{placeOfBirth}}</td></tr>
+      <tr><td class="info-label">Contact No.</td><td class="spaced">{{contact}}</td></tr>
+      <tr><td class="info-label">Baguio Address:</td><td class="spaced">{{baguioAddress}}</td></tr>
+    </table>
+  </div>
+
+  <!-- EDUCATION -->
+  <div class="section">
+    <h5 class="titled">{{titleTwo}}</h5>
+    <table>
+      <tr><td class="info-label">College:</td><td [innerHTML]="college" class="spaced"></td></tr>
+      <tr><td class="info-label">High School:</td><td [innerHTML]="highschool" class="spaced"></td></tr>
+      <tr><td class="info-label">Elementary:</td><td [innerHTML]="elementary" class="spaced"></td></tr>
+    </table>
+  </div>
+
+  <!-- AWARDS -->
+  <div class="section">
+    <h5 class="titled">{{titleThree}}</h5>
+    <table>
+      <tr><td class="info-label">Champion:</td><td [innerHTML]="champion" class="spacedTwo"></td></tr>
+    </table>
+  </div>
+
+
+
+  
